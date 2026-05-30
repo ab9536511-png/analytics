@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/analytics/page": "/analytics",
+  "/api/analytics/route": "/api/analytics",
+  "/api/appointments/route": "/api/appointments",
+  "/api/doctors/route": "/api/doctors",
+  "/api/patients/route": "/api/patients",
+  "/api/stats/route": "/api/stats",
+  "/appointments/page": "/appointments",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/patients/page": "/patients"
+}
